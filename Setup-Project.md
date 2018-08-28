@@ -271,7 +271,7 @@ Remove a line of code to file: node_modules\react-native-google-place-picker\and
     }
 ```
 
-# If Setup above have been done
+## If Setup above have been done
 ```
 react-native run-android
 ```
