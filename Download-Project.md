@@ -1,4 +1,4 @@
-## 1. Installation
+## Installation
 
 Clone react native mobile app
 ```aidl
